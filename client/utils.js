@@ -9,7 +9,7 @@ function initUmami(peertubeHelpers) {
       const umamiUrl = s['url']
       const siteId = s['site-id']
 
-      document.getElementByTagName('head')[0].insertAdjacentHTML('beforeend', `<script defer src="${umamiUrl}/script.js" data-website-id="${siteId}"></script>`)
+      document.getElementsByTagName('head')[0].insertAdjacentHTML('beforeend', `<script defer src="${umamiUrl}/script.js" data-website-id="${siteId}"></script>`)
 
       return true
     })
